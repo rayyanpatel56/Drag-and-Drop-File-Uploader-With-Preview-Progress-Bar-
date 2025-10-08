@@ -1,0 +1,79 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Upload Container */
+.upload-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 400px;
+}
+
+/* Drop Zone */
+.drop-zone {
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  padding: 40px 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+.drop-zone.dragover {
+  border-color: #007bff;
+  background-color: #f0f8ff;
+}
+
+/* Preview */
+.preview {
+  margin-bottom: 20px;
+}
+#preview-image {
+  max-width: 100%;
+  max-height: 200px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  height: 20px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #007bff;
+  transition: width 0.4s ease;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}

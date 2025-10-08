@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drag & Drop File Uploader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="upload-container">
+    <h2>Upload Your File</h2>
+    <div class="drop-zone" id="drop-zone">
+      <p>Drag & Drop your file here or click to browse</p>
+      <input type="file" id="file-input" hidden />
+    </div>
+    <div class="preview" id="preview">
+      <img id="preview-image" src="privew_2-removebg-preview.png" alt="File Preview" hidden />
+      <p id="file-name"></p>
+    </div>
+    <div class="progress-bar-container" id="progress-container" hidden>
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+    <button id="upload-button" disabled>Upload</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
